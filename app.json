@@ -1,0 +1,8 @@
+{
+    "version":  "0.9.2",
+    "version_code":  23,
+    "notes":  "إشعار حقوق ملكية التطبيق للمطوّر محمد عبدالعزيز عبدالهادي أحمد (alatekka.com) مدمج داخل البرنامج.",
+    "apk_arm64":  "https://raw.githubusercontent.com/acc-lang/almasah-updates/main/almasah-0.9.2-arm64.apk",
+    "apk_universal":  "https://raw.githubusercontent.com/acc-lang/almasah-updates/main/almasah-0.9.2-universal.apk",
+    "published_at":  "2026-12-01T10:38:30Z"
+}
